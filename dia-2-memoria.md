@@ -2,6 +2,14 @@
 
 [Voltar ao início](README.md) | [Próximo: Dia 3](dia-3-primeira-conversa.md)
 
+**Cole no Claude Code, na pasta `meu-assistente`:**
+
+```text
+Leia github.com/10mais/assistente-2027 e me guie no Dia 2, um passo por vez. Não sei programar.
+```
+
+O Claude guia você pelos passos abaixo. Esta página serve para consultar ou para fazer sozinho.
+
 **Por que hoje:** sem uma gaveta, o assistente entende o que você diz e esquece em seguida.
 
 ## 1. Crie a gaveta
@@ -19,7 +27,9 @@
 3. Procure **Supabase** e conecte.
 4. O navegador abre. Entre na sua conta, leia o que está sendo liberado e autorize.
 
-## 3. Envie o prompt
+## 3. Construa a memória
+
+**Pedido para o Claude.** Com a frase do início, o Claude já faz isto. Para fazer sozinho, copie, cole e envie.
 
 ```text
 Leia PLANO.md, CLAUDE.md e painel.html antes de começar. Hoje vamos dar memória ao assistente. Use o conector do Supabase.
@@ -66,6 +76,8 @@ No fim, anote no CLAUDE.md as regras de segurança acima e o que foi construído
 
 ## Extra: entenda o que você construiu
 
+**Pedido para o Claude.** Com a frase do início, o Claude já faz isto. Para fazer sozinho, copie, cole e envie.
+
 ```text
 Me explique o que foi construído até aqui como se eu nunca tivesse visto um banco de dados. Não mude nenhum arquivo.
 
@@ -79,3 +91,13 @@ Use frases curtas e um exemplo do dia a dia em cada item.
 ```
 
 **Técnica do dia:** peça o desenho antes da obra. Leia, corrija e só depois aprove a construção.
+
+## Roteiro para o Claude
+
+Siga as regras do [README](README.md) e esta ordem:
+
+1. Confira se `PLANO.md`, `CLAUDE.md` e `painel.html` existem. Se faltarem, proponha voltar ao Dia 1.
+2. Guie a parte 1, um item por mensagem. A senha do banco fica com a pessoa.
+3. Guie a parte 2 e confirme que você enxerga o projeto `meu-assistente`.
+4. Execute o "Pedido para o Claude" da parte 3. Mostre o desenho e espere o "aprovado".
+5. Faça a parte 4 com a pessoa e encerre o dia. A parte "Extra" é opcional: ofereça uma vez.

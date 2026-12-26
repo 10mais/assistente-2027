@@ -2,9 +2,19 @@
 
 [Voltar ao início](README.md)
 
+**Cole no Claude Code, na pasta `meu-assistente`:**
+
+```text
+Leia github.com/10mais/assistente-2027 e me guie no Dia 6, um passo por vez. Não sei programar.
+```
+
+O Claude guia você pelos passos abaixo. Esta página serve para consultar ou para fazer sozinho.
+
 **Por que hoje:** uma parte que funciona sozinha pode falhar quando se junta às outras.
 
 ## 1. Peça a revisão ao Claude Code
+
+**Pedido para o Claude.** Com a frase do início, o Claude já faz isto. Para fazer sozinho, copie, cole e envie.
 
 ```text
 Leia PLANO.md e CLAUDE.md. Meu assistente está completo e eu quero começar 2027 usando todos os dias. Faça uma revisão geral, somente nos projetos "meu-assistente". Primeiro me mostre o resultado e só corrija depois que eu aprovar.
@@ -33,6 +43,8 @@ DEPOIS DA MINHA APROVAÇÃO
 
 ## Extra: os primeiros 30 dias
 
+**Pedido para o Claude.** Com a frase do início, o Claude já faz isto. Para fazer sozinho, copie, cole e envie.
+
 ```text
 Leia PLANO.md. Meu assistente está pronto e eu quero usar em janeiro sem desistir em fevereiro. Não mude nenhum código agora.
 
@@ -52,3 +64,12 @@ Use português simples e no máximo 300 palavras. Não dê conselho de investime
 ```
 
 **Técnica do dia:** teste do começo ao fim, na ordem em que você usa no dia a dia.
+
+## Roteiro para o Claude
+
+Siga as regras do [README](README.md) e esta ordem:
+
+1. Confira no `PLANO.md` o que ficou pronto. Se faltar uma parte, revise o que existe e diga o que falta, sem fingir que está completo.
+2. Execute o "Pedido para o Claude" da parte 1. Mostre a tabela e espere o "aprovado" antes de corrigir.
+3. Faça a parte 2 com a pessoa, um item por vez.
+4. Ofereça uma vez a parte "Extra". Pergunte cada item entre colchetes, em vez de pedir que ela preencha.

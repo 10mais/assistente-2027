@@ -2,6 +2,14 @@
 
 [Voltar ao início](README.md) | [Próximo: Dia 4](dia-4-whatsapp-audio-agenda.md)
 
+**Cole no Claude Code, na pasta `meu-assistente`:**
+
+```text
+Leia github.com/10mais/assistente-2027 e me guie no Dia 3, um passo por vez. Não sei programar.
+```
+
+O Claude guia você pelos passos abaixo. Esta página serve para consultar ou para fazer sozinho.
+
 **Por que hoje:** o painel ainda mora no seu computador. Para o Muse gravar nele, o painel precisa de um endereço na internet e de uma porta com chave.
 
 ## 1. Crie a Vercel e conecte
@@ -15,7 +23,9 @@
 
 No gerenciador de senhas, gere uma senha de 40 letras e números, sem símbolos. Salve com o nome `CHAVE_MUSE`. É ela que impede outra pessoa de mexer nos seus dados.
 
-## 3. Envie o prompt
+## 3. Publique o painel
+
+**Pedido para o Claude.** Com a frase do início, o Claude já faz isto. Para fazer sozinho, copie, cole e envie.
 
 ```text
 Leia PLANO.md, CLAUDE.md e painel.html. Hoje o painel vai para a internet e ganha uma porta para o Muse, o agente da Meta. O Muse conversa comigo e usa essa porta para gravar e ler os meus registros.
@@ -79,7 +89,7 @@ O Claude vai pedir isto no meio do caminho:
 
 Quem se conecta é o painel, dentro do Muse. Não existe um menu para isso: você [pede na conversa](https://www.meta.com/pt-br/help/superintelligence/1687253048996149/).
 
-1. Em uma conversa nova, cole o texto do arquivo `MUSE.md` que o Claude criou. Ele deve ficar parecido com este:
+1. Em uma conversa nova, cole o **texto para o Muse** que está no arquivo `MUSE.md`, criado pelo Claude. Ele deve ficar parecido com este:
 
 ```text
 Quero criar um conector personalizado para o meu painel.
@@ -105,6 +115,8 @@ Gere o link seguro para eu informar o token. Depois conecte, liste as cinco ferr
 
 ## 7. Ensine as regras ao Muse
 
+**Texto para o Muse:**
+
 ```text
 Guarde estas regras para todas as nossas conversas:
 
@@ -126,3 +138,14 @@ Repita as regras com as suas palavras para eu conferir.
 - [ ] "Gastei no mercado" faz o Muse perguntar o valor.
 
 **Técnica do dia:** a IA interpreta e o sistema calcula.
+
+## Roteiro para o Claude
+
+Siga as regras do [README](README.md) e esta ordem:
+
+1. Confira se o painel já guarda dados no Supabase. Se não, proponha voltar ao Dia 2.
+2. Avise que este é o dia mais longo e que dá para parar e voltar depois.
+3. Guie as partes 1 e 2, um item por mensagem. A pessoa guarda a `CHAVE_MUSE` com ela e não mostra a você.
+4. Execute o "Pedido para o Claude" da parte 3. Quando ele pedir os segredos, guie a parte 4.
+5. Guie as partes 5, 6 e 7. Mostre cada "Texto para o Muse" já com o endereço real do painel, nunca com a chave.
+6. Faça a parte 8 com a pessoa e encerre o dia.

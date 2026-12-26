@@ -2,24 +2,21 @@
 
 [Voltar ao início](README.md) | [Próximo: Dia 2](dia-2-memoria.md)
 
-## 1. Assine e instale
+**Antes:** faça a [Preparação](README.md#preparação-antes-do-dia-1). O Dia 1 começa com o Claude instalado e a pasta `meu-assistente` aberta.
 
-1. Entre em [claude.ai](https://claude.ai) e crie a sua conta.
-2. Assine o plano **Pro**. O plano grátis não inclui o Claude Code.
-3. Baixe o aplicativo para [Windows](https://claude.ai/claude-code/desktop-download?platform=win) ou [Mac](https://claude.ai/claude-code/desktop-download?platform=mac).
-4. Instale, abra e entre com a mesma conta.
-5. Clique na aba **Code**, no alto da barra lateral. O Claude Code já está ali.
+**Cole no Claude Code, na pasta `meu-assistente`:**
 
-## 2. Prepare a pasta
+```text
+Leia github.com/10mais/assistente-2027 e me guie no Dia 1, um passo por vez. Não sei programar.
+```
 
-1. No seu computador, crie uma pasta vazia chamada `meu-assistente`.
-2. No aplicativo, logo abaixo da caixa de mensagem, escolha a primeira opção do grupo **Local**.
-3. Ao lado, clique em **Open folder…** e selecione a pasta.
-4. Deixe a permissão em **Manual**. Assim, o Claude pede a sua aprovação antes de cada mudança.
+O Claude guia você pelos passos abaixo. Esta página serve para consultar ou para fazer sozinho.
 
-## 3. Envie o prompt
+## 1. Conte a sua vida e receba o painel
 
-Copie o texto inteiro, cole na caixa de mensagem e envie. Responda uma pergunta por vez, com exemplos reais.
+**Pedido para o Claude.** Com a frase do início, o Claude já faz isto. Para fazer sozinho, copie, cole e envie.
+
+Responda uma pergunta por vez, com exemplos reais.
 
 ```text
 Quero construir meu assistente pessoal de IA para organizar meu dinheiro, minha rotina e meus hábitos em 2027. Não sei programar, então explique tudo em português simples, com o porquê de cada escolha.
@@ -38,10 +35,20 @@ Hoje, faça só isto:
 Não crie contas, não instale nada e não peça senhas, chaves ou dados bancários hoje. No fim, me diga como abrir o painel e qual é o próximo passo.
 ```
 
-## 4. Confira
+## 2. Confira
 
 - [ ] A pasta tem três arquivos: `PLANO.md`, `CLAUDE.md` e `painel.html`.
 - [ ] O painel abre quando você clica no arquivo e avisa que os dados são de exemplo.
 - [ ] O plano fala das suas metas. Se algo não parece com você, peça para corrigir.
 
 **Técnica do dia:** deixe a IA entrevistar você antes de pedir qualquer coisa a ela.
+
+## Roteiro para o Claude
+
+Siga as regras do [README](README.md) e esta ordem:
+
+1. Confira se a pasta aberta é a `meu-assistente` e se está vazia. A Preparação já está feita se a pessoa chegou até você.
+2. Diga em até 4 linhas o que vai ficar pronto hoje: um plano e um painel com dados de exemplo. Já faça a primeira pergunta da entrevista na mesma mensagem.
+3. Execute o "Pedido para o Claude" da parte 1. A entrevista tem no máximo 7 perguntas, uma por mensagem. Não crie arquivos antes de terminar.
+4. No `CLAUDE.md`, inclua também: a pessoa não programa, um passo por vez, nunca pedir chaves, e o endereço deste guia, `github.com/10mais/assistente-2027`.
+5. Faça a parte 2 com a pessoa e encerre o dia. Supabase, Vercel e Muse ficam para os próximos dias.

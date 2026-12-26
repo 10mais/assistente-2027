@@ -2,11 +2,19 @@
 
 [Voltar ao início](README.md) | [Próximo: Dia 6](dia-6-conferencia-final.md)
 
+**Cole no Claude Code, na pasta `meu-assistente`:**
+
+```text
+Leia github.com/10mais/assistente-2027 e me guie no Dia 5, um passo por vez. Não sei programar.
+```
+
+O Claude guia você pelos passos abaixo. Esta página serve para consultar ou para fazer sozinho.
+
 **Por que hoje:** anotar a meta é fácil. O que costuma faltar é alguém perguntando no dia seguinte.
 
 ## 1. Crie as duas mensagens automáticas
 
-Troque os horários pelos seus e envie ao Muse:
+Troque os horários pelos seus. **Texto para o Muse:**
 
 ```text
 Crie duas tarefas recorrentes, no horário de Brasília.
@@ -39,7 +47,7 @@ Fale do jeito que você fala de verdade e confira cada mensagem no painel.
 - [ ] "marca dentista dia 8 às 15h" e depois responda "não"
 - [ ] Um áudio com barulho de fundo
 
-Achou um erro no painel ou na gravação? Envie ao Claude Code:
+Achou um erro no painel ou na gravação? Conte ao Claude. **Pedido para o Claude:**
 
 ```text
 Usei o assistente por um dia inteiro. Corrija somente os problemas abaixo.
@@ -53,3 +61,13 @@ Antes de mudar, olhe os registros, me diga a causa e como você confirmou. Se o 
 ```
 
 **Técnica do dia:** use de verdade, por um dia inteiro, antes de confiar.
+
+## Roteiro para o Claude
+
+Siga as regras do [README](README.md) e esta ordem:
+
+1. Confira no `PLANO.md` se o Muse já grava no painel. Se não, proponha voltar ao Dia 3. Sem a agenda do Dia 4, tire a agenda do texto da manhã.
+2. Pergunte a que horas a pessoa quer o resumo e a cobrança. Mostre o "Texto para o Muse" da parte 1 com esses horários.
+3. Guie a parte 2, um item por mensagem.
+4. Mostre a lista da parte 3 e explique que ela usa ao longo do dia. Encerre por enquanto e diga para voltar a esta conversa com os erros que encontrar.
+5. Quando ela voltar com erros, siga o último "Pedido para o Claude", um problema por vez.
